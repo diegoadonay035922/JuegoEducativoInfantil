@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "574188954554",
+    "project_id": "pruelogin-ecaa7",
+    "storage_bucket": "pruelogin-ecaa7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:574188954554:android:9bb3b26d0f05d3f2a97383",
+        "android_client_info": {
+          "package_name": "com.revolutionarieSSpaces.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5QDgyDMRh61PaihnvAfmMgrzlvioMalY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

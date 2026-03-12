@@ -1,0 +1,80 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dialog_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/titulo_seleccion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Seleccione el animal"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:paddingBottom="16dp"/>
+
+    <!-- Primera fila con 2 imágenes -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/img_pantera"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/pantera"
+            android:layout_margin="8dp"
+            android:contentDescription="Pantera" />
+
+        <ImageView
+            android:id="@+id/img_perro"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/perro"
+            android:layout_margin="8dp"
+            android:contentDescription="Perro" />
+    </LinearLayout>
+
+    <!-- Segunda fila con 1 imagen -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/img_leon"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/leon"
+            android:layout_margin="8dp"
+            android:contentDescription="León" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reproducir sonido"
+            android:textSize="18sp"
+            android:layout_marginRight="8dp"/>
+
+        <ImageView
+            android:id="@+id/icono_bocina"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/blackbocine"
+            android:contentDescription="Bocina" />
+    </LinearLayout>
+</LinearLayout>

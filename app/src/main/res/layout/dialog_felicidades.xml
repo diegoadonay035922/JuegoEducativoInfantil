@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dialog_felicidades"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:padding="20dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/txt_felicidades"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¡Felicidades!"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:paddingBottom="24dp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/btn_ir_menu"
+            android:layout_width="148dp"
+            android:layout_height="48dp"
+            android:background="#0bb622"
+            android:text="Ir al menú"
+            android:textColor="@android:color/white"
+            android:layout_marginRight="16dp"/>
+
+        <Button xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/btn_siguiente"
+            android:layout_width="148dp"
+            android:layout_height="48dp"
+            android:background="#0bb622"
+            android:text="Siguiente nivel"
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+</LinearLayout>

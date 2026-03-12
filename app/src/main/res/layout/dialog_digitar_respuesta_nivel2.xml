@@ -1,0 +1,52 @@
+<!-- dialog_digitar_respuesta_nivel1.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dialog_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:id="@+id/text_titulo"
+        android:text="Resta"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"/>
+
+    <TextView
+        android:layout_marginTop="10dp"
+        android:text="🍓 = 11  y  🍇 = 11\n\n¿🍓 - 🍇?"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content"
+        android:layout_width="300dp"/>
+
+    <EditText
+        android:id="@+id/input_respuesta"
+        android:hint="Escriba su respuesta"
+        android:layout_gravity="center"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:layout_marginTop="16dp"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+        android:gravity="center">
+
+        <Button xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/btn_verificar"
+            android:layout_width="300dp"
+            android:layout_height="40dp"
+            android:background="#0093ff"
+            android:text="Verificar"
+            android:textColor="@android:color/white"/>
+    </LinearLayout>
+</LinearLayout>

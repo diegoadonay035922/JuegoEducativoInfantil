@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PRUE"
+        tools:targetApi="31">
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel5InglesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel4InglesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel3InglesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel2InglesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".InglesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel1InglesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel5MatematicasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel4MatematicasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel3MatematicasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel2MatematicasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel1MatematicasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MatematicaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel5CienciasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel4CienciasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel3CienciasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel2CienciasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Nivel1CienciasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CienciaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Meta-data de Google Sign-In -->
+        <meta-data
+            android:name="com.google.android.gms.client_id"
+            android:value="512121833547-iojuhkpasutemsim2kkunnpcs166j13f.apps.googleusercontent.com" />
+    </application>
+
+</manifest>
